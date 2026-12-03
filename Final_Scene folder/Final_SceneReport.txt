@@ -1,0 +1,35 @@
+Report created: 
+	12/3/2026	12:09:04 PM
+
+Project name: Final_Scene.aep
+
+Source files collected to: 
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\LIA_GitHub_AE_Package\Final_Scene folder
+
+Source files collected: All
+
+Collected comps:  
+	Final_Scene
+	scene-1
+	housegone
+	CandyLauncher
+	JACK
+	CandyBar.svg
+	Candy_bar
+	
+Number of collected files:  7
+
+Size of collected files:  13.3 MB
+
+Collected source files: 
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Assets\lack_picture 1.svg
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Candy_bar.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\CandyLauncher.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Environments and Scenes\House.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Environments and Scenes\housegone.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\explosionpixabay.gif
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\JACK.ai
+	
+Rendering plug-ins:
+	Classic 3D
+	

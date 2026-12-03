@@ -1,0 +1,31 @@
+Report created: 
+	12/3/2026	12:11:55 PM
+
+Project name: Recoil.aep
+
+Source files collected to: 
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\LIA_GitHub_AE_Package\Recoil folder
+
+Source files collected: All
+
+Collected comps:  
+	Recoil
+	CandyLauncher
+	CandyCorn
+	background_shooting
+	background_shooting 2
+	
+Number of collected files:  5
+
+Size of collected files:  1.4 MB
+
+Collected source files: 
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Assets\Jack_Body.svg
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Assets\Jack_Head.svg
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\CandyCorn.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\CandyLauncher.ai
+	E:\Vanier\Semester 3\motion-graphics2026\Projects\Animated Story\Environments and Scenes\background_alleyway.ai
+	
+Rendering plug-ins:
+	Classic 3D
+	
