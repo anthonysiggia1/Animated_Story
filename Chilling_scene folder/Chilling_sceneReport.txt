@@ -1,0 +1,53 @@
+Report created: 
+	12/1/2026	4:46:15 PM
+
+Project name: Chilling_scene.aep
+
+Source files collected to: 
+	D:\Vanier 3\Motion graphic\Packaged\Chilling_scene folder
+
+Source files collected: All
+
+Collected comps:  
+	Comp 1
+	Scene-5
+	Denis_Back(left)
+	Denis_Sideview
+	jack_back
+	jack_sideview(left)
+	Wall_door
+	Smiley_dent
+	Dent
+	haha
+	hands_dent
+	Speech_bubble
+	Dent_hehe
+	JACK
+	jack_back 2
+	Jack_sideview(right)
+	
+Number of collected files:  16
+
+Size of collected files:  20.4 MB
+
+Collected source files: 
+	C:\Users\Xande\Downloads\Speech_bubble.ai
+	C:\Users\Xande\Downloads\Wall_door.ai
+	D:\Vanier 3\Motion graphic\Animation_Assets\Denis_Sideview.ai
+	D:\Vanier 3\Motion graphic\Animation_Assets\jack_back.ai
+	D:\Vanier 3\Motion graphic\Animation_Assets\jack_sideview(left).ai
+	D:\Vanier 3\Motion graphic\Denis_Back(left).ai
+	D:\Vanier 3\Motion graphic\Dent.ai
+	D:\Vanier 3\Motion graphic\Dent_hehe.ai
+	D:\Vanier 3\Motion graphic\haha.ai
+	D:\Vanier 3\Motion graphic\hands_dent.ai
+	D:\Vanier 3\Motion graphic\JACK.ai
+	D:\Vanier 3\Motion graphic\jack_back.ai
+	D:\Vanier 3\Motion graphic\Jack_sideview(right).ai
+	D:\Vanier 3\Motion graphic\jack_sideview.ai
+	D:\Vanier 3\Motion graphic\Scenes\Scene-5.ai
+	D:\Vanier 3\Motion graphic\Smiley_dent.ai
+	
+Rendering plug-ins:
+	Classic 3D
+	
